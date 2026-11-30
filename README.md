@@ -34,7 +34,7 @@ The project explores popularity-based recommendations, K-Nearest Neighbors (KNN)
 - Streamlit
 - Git & GitHub
 
-##✨ **Key Features**
+✨ **Key Features**
 
 🎯 Personalized Recommendations: Generates Top-10 movie recommendations based on customer IDs.
 🤖 Machine Learning: Uses SVD-based matrix factorization to predict user ratings.
