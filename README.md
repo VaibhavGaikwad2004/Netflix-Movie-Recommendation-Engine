@@ -31,6 +31,18 @@ The project explores popularity-based recommendations, K-Nearest Neighbors (KNN)
 - Scikit-Surprise
 - Google Colab
 - Jupyter Notebook
+- Streamlit
+- Git & GitHub
+
+##✨ **Key Features**
+
+🎯 Personalized Recommendations: Generates Top-10 movie recommendations based on customer IDs.
+🤖 Machine Learning: Uses SVD-based matrix factorization to predict user ratings.
+📊 Multiple Algorithms: Implements Popularity-Based Filtering, KNN, and SVD.
+⚡ Optimized Model: Uses hyperparameter tuning to improve recommendation accuracy.
+🎬 Movie Information: Displays movie titles, release years, and predicted ratings.
+🖥️ Interactive Web Application: Built using Streamlit for an easy-to-use interface.
+🚫 Duplicate Recommendation Prevention: Excludes movies that users have already rated.
 
 ## 📂 Dataset
 
@@ -115,25 +127,87 @@ Developed a recommendation function that:
 - Returns the Top-10 movies with the highest predicted ratings.
 - Displays movie titles, release years, and predicted ratings.
 
+🖥️ Streamlit Web Application
+
+The trained SVD model is integrated into a Streamlit application.
+
+Users can enter their customer ID and receive personalized movie recommendations through an interactive web interface.
+
+📁 Project Structure
+
+Netflix-Movie-Recommendation-Engine/
+│
+├── app.py                 # Streamlit application
+├── svd_model.pkl          # Trained SVD recommendation model
+├── movie_titles.csv       # Movie information dataset
+├── user_ratings.csv       # User ratings dataset
+├── requirements.txt       # Python dependencies
+├── .gitignore             # Git ignored files
+└── README.md              # Project documentation
+
 ## 🚀 How to Run
 
-1. Clone this repository:
+## ⚡ Installation & Execution
 
-   ```bash
-   git clone https://github.com/VaibhavGaikwad2004/Netflix-Movie-Recommendation-Engine.git
-   ```
+Follow the steps below to set up and run the Netflix Movie Recommendation Engine on your local machine.
 
-2. Install the required libraries:
+### 1. Clone the Repository
 
-   ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn scikit-surprise
-   ```
+```bash
+git clone https://github.com/VaibhavGaikwad2004/Netflix-Movie-Recommendation-Engine.git
+```
 
-3. Open the notebook in Google Colab or Jupyter Notebook.
+### 2. Navigate to the Project Directory
 
-4. Provide the Netflix dataset files and update the dataset paths as required.
+```bash
+cd Netflix-Movie-Recommendation-Engine
+```
 
-5. Execute the notebook cells in sequence.
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the Virtual Environment
+
+**For Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+**For Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+### 5. Install the Required Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the Streamlit Application
+
+```bash
+streamlit run app.py
+```
+
+### 7. Access the Application
+
+After executing the command, Streamlit will start the application and display a local URL in your terminal.
+
+Open the following URL in your web browser:
+
+```text
+http://localhost:8501
+```
+
+You can now interact with the Netflix Movie Recommendation Engine and explore personalized movie recommendations.
+
+**Note:** Make sure all required project files, including `svd_model.pkl`, `movie_titles.csv`, and `user_ratings.csv`, are present in the project directory before running the application.
 
 ## 📊 Key Results
 
