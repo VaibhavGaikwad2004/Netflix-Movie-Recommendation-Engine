@@ -2,6 +2,14 @@
 
 # 🎬 Netflix Movie Recommendation System
 
+## 🌐 Live Demo
+
+**Try the application online:**
+
+🚀 [Netflix Movie Recommendation Engine – Live Application](https://netflix-movie-recommendation-engine-ufjk5xkpc79jpbe7a5hmyc.streamlit.app/)
+
+Explore personalized movie recommendations using the interactive Streamlit application.
+
 ## 📌 Project Overview
 
 This project focuses on building a personalized movie recommendation system using Netflix rating data.
